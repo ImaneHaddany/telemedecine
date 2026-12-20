@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.SalleAttenteController" spacing="15">
+    <Label text="Salle d'attente virtuelle" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    <Label text="Voici les patients qui attendent leur consultation :"/>
+
+    <ListView fx:id="listeAttente" VBox.vgrow="ALWAYS" style="-fx-font-size: 14px;"/>
+
+    <Button text="Retour au tableau de bord" onAction="#handleRetour"/>
+</VBox>

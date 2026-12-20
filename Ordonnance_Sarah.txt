@@ -1,0 +1,7 @@
+=== ORDONNANCE MÉDICALE ===
+Patient : Sarah
+
+Médicaments prescrits :
+- doliprane | Dosage : 2 fois par jour
+
+Généré le : 2026-12-10

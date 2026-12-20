@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.DashboardController"
+      alignment="CENTER" spacing="20">
+    <Label text="Bienvenue sur le Tableau de Bord !" style="-fx-font-size: 24px;"/>
+    <Label fx:id="welcomeLabel" text="Utilisateur inconnu"/>
+
+    <Button text="Déconnexion" onAction="#handleLogout"/>
+</VBox>

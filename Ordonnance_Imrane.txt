@@ -1,0 +1,7 @@
+=== ORDONNANCE MÉDICALE ===
+Patient : Imrane
+
+Médicaments prescrits :
+- jhwdh | Dosage : dasd
+
+Généré le : 2026-12-08
